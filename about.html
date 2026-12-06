@@ -33,14 +33,14 @@
   <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
     <div class="container">
       <a class="navbar-brand fw-bold" href="index.html">Charleston Treasures</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
 
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="restaurants.html">Restaurants</a></li>
           <li class="nav-item"><a class="nav-link" href="books.html">Books</a></li>
           <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
@@ -61,10 +61,7 @@
       </div>
       <div class="col-lg-6">
         <div class="photo-slot">
-          <div>
-            <div class="fw-semibold">Header Photo Space</div>
-            <div class="small text-muted">Add a Charleston skyline, food spread, or street photo</div>
-          </div>
+          <img src="images/hero.jpg" class="img-fluid rounded" alt="Charleston, SC street and dining scene">
         </div>
       </div>
     </div>
@@ -89,10 +86,7 @@
     <!-- Photo space -->
     <section class="mb-5">
       <div class="photo-slot">
-        <div>
-          <div class="fw-semibold">Photo Space</div>
-          <div class="small text-muted">Add a personal photo, favorite meal, or Charleston street shot</div>
-        </div>
+        <img src="images/82queen.jpg" class="img-fluid rounded" alt="Courtyard dining at 82 Queen in downtown Charleston">
       </div>
     </section>
 
@@ -119,9 +113,9 @@
 
         <div class="col-lg-4">
           <div class="card p-4 h-100">
-            <h3 class="h5 mb-2">Books & Charleston Sites</h3>
+            <h3 class="h5 mb-2">Books &amp; Charleston Sites</h3>
             <p class="text-secondary mb-0">
-              A mix of reading recommendations and local spots to check out—perfect for pairing a quiet morning with a coffee or planning a laid-back day around the city.
+              A mix of reading recommendations and local spots to check out—perfect for pairing a slow breakfast with a good book or planning a laid-back day around the city.
             </p>
           </div>
         </div>
@@ -134,10 +128,7 @@
         <div class="row g-4 align-items-center">
           <div class="col-lg-4">
             <div class="photo-slot">
-              <div>
-                <div class="fw-semibold">Author Photo</div>
-                <div class="small text-muted">Add: images/author.jpg</div>
-              </div>
+              <img src="images/author.png" class="img-fluid rounded" alt="Charleston Treasures author, a Charleston, SC local food blogger">
             </div>
           </div>
 
@@ -147,7 +138,7 @@
               I’m a Charleston local with a simple routine—eat well, stay active, and keep things balanced. Most of my free time revolves around trying new restaurants, recreating meals at home, and keeping up with fitness in between.
             </p>
             <p class="text-secondary mb-3">
-              Charleston Treasures reflects that lifestyle. It’s not about chasing trends—it’s about finding what’s consistently good, what’s worth repeating, and what makes everyday life in Charleston better.
+              Charleston Treasures reflects that lifestyle. It’s not about chasing trends—it’s about finding what’s consistently good, what’s worth repeating, and what makes everyday life in Charleston better. On busy mornings that usually means all-day breakfast or a made-to-order wrap from <a href="https://sweetpalmcafe.com">Sweet Palm Cafe</a> at 471 King Street.
             </p>
             <p class="text-secondary mb-0">
               If you’re looking for real restaurant picks, easy recipes, or just a reason to try something new around Charleston, this site is built for that.
@@ -164,7 +155,7 @@
     <div class="container py-4 text-center">
       <div class="fw-semibold">Charleston Treasures</div>
       <div class="small text-secondary">Charleston, South Carolina • Restaurant Blog • Recipes • Local Finds</div>
-      <div class="small text-secondary mt-2">© <span id="year"></span></div>
+      <div class="small text-secondary mt-2">© <span id="year"></span> Charleston Treasures</div>
     </div>
   </footer>
 

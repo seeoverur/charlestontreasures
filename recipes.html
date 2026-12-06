@@ -25,7 +25,7 @@
   <nav class="navbar navbar-expand-lg bg-white border-bottom">
     <div class="container">
       <a class="navbar-brand fw-bold" href="index.html">Charleston Treasures</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
 
@@ -35,7 +35,7 @@
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="restaurants.html">Restaurants</a></li>
           <li class="nav-item"><a class="nav-link" href="books.html">Books</a></li>
-          <li class="nav-item"><a class="nav-link active" href="recipes.html">Recipes</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="recipes.html">Recipes</a></li>
           <li class="nav-item"><a class="nav-link" href="charleston-sites.html">Charleston Sites</a></li>
         </ul>
       </div>
@@ -55,30 +55,30 @@
 
     <!-- RECIPE 1 -->
     <section class="card p-4 recipe-block">
-      <h2 class="h3">Lowcountry Shrimp & Grits</h2>
+      <h2 class="h3">Lowcountry Shrimp &amp; Grits</h2>
       <p class="text-secondary">
         A classic Charleston-style dish—creamy grits, seasoned shrimp, and a simple pan sauce that brings everything together.
       </p>
 
-      <h5>Ingredients</h5>
+      <h3 class="h5">Ingredients</h3>
       <ul>
         <li>1 cup stone-ground grits</li>
         <li>4 cups water or chicken broth</li>
         <li>1 cup shredded cheddar cheese</li>
-        <li>1 lb shrimp (peeled & deveined)</li>
+        <li>1 lb shrimp (peeled &amp; deveined)</li>
         <li>4 slices bacon (chopped)</li>
         <li>2 cloves garlic (minced)</li>
         <li>1 tbsp butter</li>
-        <li>Salt & pepper to taste</li>
+        <li>Salt &amp; pepper to taste</li>
         <li>Optional: green onions</li>
       </ul>
 
-      <h5>Instructions</h5>
+      <h3 class="h5">Instructions</h3>
       <ol>
-        <li>Bring water or broth to a boil. Stir in grits, reduce heat, and cook until thick and creamy.</li>
+        <li>Bring water or broth to a boil with a pinch of salt. Stir in grits, reduce heat to low, and cook 40–50 minutes, stirring often, until thick and creamy.</li>
         <li>Stir in cheese and butter. Season with salt and pepper.</li>
-        <li>In a pan, cook bacon until crispy. Remove and set aside.</li>
-        <li>In the same pan, sauté garlic and shrimp until pink and cooked through.</li>
+        <li>In a pan, cook bacon until crispy. Remove and set aside, leaving the drippings in the pan.</li>
+        <li>In the same pan, sauté garlic for 30 seconds, then add shrimp and cook 2–3 minutes until pink and cooked through.</li>
         <li>Return bacon to the pan and mix together.</li>
         <li>Serve shrimp over grits and top with green onions if desired.</li>
       </ol>
@@ -88,12 +88,12 @@
 
     <!-- RECIPE 2 -->
     <section class="card p-4 recipe-block">
-      <h2 class="h3">Simple Southern Chicken & Rice</h2>
+      <h2 class="h3">Simple Southern Chicken &amp; Rice</h2>
       <p class="text-secondary">
         A one-pot comfort meal that’s easy to make and perfect for leftovers.
       </p>
 
-      <h5>Ingredients</h5>
+      <h3 class="h5">Ingredients</h3>
       <ul>
         <li>2 cups cooked chicken (shredded)</li>
         <li>1 cup white rice</li>
@@ -103,12 +103,12 @@
         <li>Salt, pepper, and paprika</li>
       </ul>
 
-      <h5>Instructions</h5>
+      <h3 class="h5">Instructions</h3>
       <ol>
         <li>Sauté onion in butter until soft.</li>
         <li>Add rice and stir for 1–2 minutes.</li>
-        <li>Pour in broth, bring to a boil, then reduce heat and cover.</li>
-        <li>Cook until rice is tender.</li>
+        <li>Pour in broth, bring to a boil, then reduce heat to low and cover.</li>
+        <li>Cook about 18 minutes, until the rice is tender and the broth is absorbed.</li>
         <li>Stir in shredded chicken and season to taste.</li>
       </ol>
     </section>
@@ -122,7 +122,7 @@
         A quick brunch option that fits right into a Charleston morning—simple, fresh, and easy.
       </p>
 
-      <h5>Ingredients</h5>
+      <h3 class="h5">Ingredients</h3>
       <ul>
         <li>2 slices sourdough bread</li>
         <li>1 ripe avocado</li>
@@ -131,7 +131,7 @@
         <li>Lemon juice</li>
       </ul>
 
-      <h5>Instructions</h5>
+      <h3 class="h5">Instructions</h3>
       <ol>
         <li>Toast bread until golden.</li>
         <li>Mash avocado with lemon juice, salt, and pepper.</li>
@@ -141,10 +141,11 @@
       </ol>
     </section>
 
-    <!-- ADD MORE RECIPES BELOW -->
+    <!-- CLOSING NOTE -->
     <section class="mt-5 text-center">
       <p class="text-secondary">
-        Add more recipes by copying a recipe block and pasting it below. This page is designed to grow into a full recipe collection.
+        New recipes are added as they’re tested. Not cooking today? <a href="https://sweetpalmcafe.com">Sweet Palm Cafe</a>
+        on King Street serves breakfast all day, plus made-to-order wraps and burritos.
       </p>
     </section>
 
@@ -155,7 +156,7 @@
     <div class="container py-4 text-center">
       <div class="fw-semibold">Charleston Treasures</div>
       <div class="small text-secondary">Lowcountry Recipes • Charleston Inspired Cooking</div>
-      <div class="small text-secondary mt-2">© <span id="year"></span></div>
+      <div class="small text-secondary mt-2">© <span id="year"></span> Charleston Treasures</div>
     </div>
   </footer>
 
